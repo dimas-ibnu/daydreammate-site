@@ -1,0 +1,8 @@
+body { margin: 0; background: #0b0809; color: #ddd; font: 16px/1.6 system-ui, -apple-system, sans-serif; }
+main { max-width: 680px; margin: 0 auto; padding: 48px 24px 64px; }
+h1 { color: #e0453a; font-size: 1.8rem; margin: 0 0 4px; }
+h2 { color: #fff; font-size: 1.1rem; margin-top: 28px; }
+a { color: #e57368; }
+nav { margin-bottom: 32px; font-size: 14px; }
+nav a { margin-right: 16px; }
+.dim { color: #888; font-size: 14px; }
